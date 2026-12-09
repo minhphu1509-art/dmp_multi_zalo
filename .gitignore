@@ -1,0 +1,48 @@
+# Dependencies / build output
+node_modules/
+dist/
+target/
+src-tauri/target/
+src-tauri/gen/
+installer/target/
+installer/payload.zip
+*.tsbuildinfo
+
+# Local data / profiles / databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+profiles/
+app-data/
+
+# Secrets / certificates / signing
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+*secret*
+*credential*
+!src-tauri/src/secrets.rs
+
+# Release artifacts
+*.exe
+*.msi
+*.zip
+*.7z
+release/
+releases/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log

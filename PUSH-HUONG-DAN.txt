@@ -1,0 +1,20 @@
+DMP Multi Zalo - Huong dan commit len GitHub
+Repo: https://github.com/minhphu1509-art/dmp_multi_zalo
+
+1. Giai nen file dmp-multi-zalo-github-repo-v0.2.2.zip
+2. Mo terminal trong thu muc vua giai nen (thu muc chua README.md, package.json, src, src-tauri)
+3. Chay tung lenh:
+
+git init
+git add .
+git commit -m "Initial commit: DMP Multi Zalo 0.2.2"
+git remote add origin https://github.com/minhphu1509-art/dmp_multi_zalo.git
+git branch -M main
+git push -u origin main
+
+Neu repo da co README/commit san tren GitHub va push bi tu choi, dung:
+git pull origin main --allow-unrelated-histories
+# giai quyet conflict neu co, sau do:
+git push -u origin main
+
+Luu y: khong commit .env, token, API key, chung thu/khoa ky, database hay profile Zalo.
